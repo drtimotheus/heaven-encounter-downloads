@@ -1,6 +1,6 @@
 # Heaven Encounter: Friends Preview (Mac) 🌅
 
-**Heaven Encounter** is a 3D game made in Unreal Engine 5. You walk through the Terrace of New Arrivals and the City of Light, meet saints at their homes, swim the River of Life, and join the **Sea of Glass Live Rave**. That's a weekly worship dance party where friends around the world share the same set at the same moment.
+**Heaven Encounter** is a 3D game made in Unreal Engine 5. You walk through the Terrace of New Arrivals and the City of Light, step inside the saints' furnished homes, swim the River of Life, and join the **Sea of Glass Live Rave**. That's a weekly worship dance party where friends around the world share the same set at the same moment.
 
 This is an early preview for friends. Thank you for being first! 🙌
 
@@ -33,7 +33,7 @@ The first start can take a minute while the game loads. Please be patient.
 ## Join the Live Rave 🎶
 1. Get your **weekly invite code** at **https://sea-of-glass-live.pages.dev/join/**
 2. On the game's title screen, choose **Join the Live Rave — Sea of Glass Live**.
-3. Tick **Connect to Sea of Glass Live**, enter your invite code and join.
+3. **Connect to Sea of Glass Live** is on by default, so just enter your invite code and join. (Untick it only if you want the practice server.)
 4. The show starts **Mondays at 8:00 PM Pacific**. Everyone hears the same mix at the same moment.
 
 No Mac? You can still listen in your browser at **https://sea-of-glass-live.pages.dev/listen/**.
