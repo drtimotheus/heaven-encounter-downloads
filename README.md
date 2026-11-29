@@ -4,10 +4,10 @@
 
 This is an early preview for friends. Thank you for being first! 🙌
 
-## What's new in v0.9.4
-- Final Saints' Quarter polish: the distant white wall is cleared from the horizon beyond Ruth's house and Enoch's arch; David's listening alcove lets you switch worship tracks with a smooth crossfade; Enoch's doorway has a subtle light shimmer; and Paul's spoken KJV quotes now show their quotation marks.
-- Walk into **Enoch's six places** through the portal in his house.
-- Phase 10 polish: smoother play in the saints' quarter, a corrupt save no longer crashes the game, dialogue topic buttons stay on one line, and city voices stay quiet inside Enoch's places.
+## What's new in v0.9.5
+- Two walk-in round pastel cottages in the Children's Village: a **Story Room** with picture books and floor cushions, and a **Craft Room** with flower crowns, ribbons, and a craft table.
+- David now plays his cedar lyre in his listening alcove — he strums in time with the songs, adds a flourish when you choose a song, and pauses smoothly during conversation.
+- This build passed all 106 editor automation tests and holds a steady 60 fps in capped play.
 
 ## What you need
 - A Mac with **Apple Silicon** (M1 or newer). Intel Macs aren't supported.
