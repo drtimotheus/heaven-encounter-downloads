@@ -4,7 +4,8 @@
 
 This is an early preview for friends. Thank you for being first! 🙌
 
-## What's new in v0.9.3
+## What's new in v0.9.4
+- Final Saints' Quarter polish: the distant white wall is cleared from the horizon beyond Ruth's house and Enoch's arch; David's listening alcove lets you switch worship tracks with a smooth crossfade; Enoch's doorway has a subtle light shimmer; and Paul's spoken KJV quotes now show their quotation marks.
 - Walk into **Enoch's six places** through the portal in his house.
 - Phase 10 polish: smoother play in the saints' quarter, a corrupt save no longer crashes the game, dialogue topic buttons stay on one line, and city voices stay quiet inside Enoch's places.
 
