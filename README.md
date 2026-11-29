@@ -4,6 +4,10 @@
 
 This is an early preview for friends. Thank you for being first! 🙌
 
+## What's new in v0.9.3
+- Walk into **Enoch's six places** through the portal in his house.
+- Phase 10 polish: smoother play in the saints' quarter, a corrupt save no longer crashes the game, dialogue topic buttons stay on one line, and city voices stay quiet inside Enoch's places.
+
 ## What you need
 - A Mac with **Apple Silicon** (M1 or newer). Intel Macs aren't supported.
 - **macOS 14 (Sonoma) or newer.**
